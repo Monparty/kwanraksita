@@ -1,0 +1,71 @@
+{
+    "name": "Raksita Kongmeekaew",
+    "title": "Content Creator",
+    "contact": {
+        "location": "Nonthaburi, Thailand",
+        "phone": "+66 65 498 5285",
+        "email": "raksitakwan23@gmail.com"
+    },
+    "profile": "Public Relations graduate with experience in live television production, video editing and public communication. Edited fan-project videos for social media and for an LED screen at a shopping mall in the Philippines, and developed content for a TikTok channel with 505K likes. Seeking a Content Creator role.",
+    "experience": [
+        {
+            "role": "Hotline Officer",
+            "organisation": "Department of Disease Control, Ministry of Public Health",
+            "period": "Aug 2024 – Present",
+            "points": [
+                "Handle calls to the 1422 public hotline, responding to enquiries and complaints.",
+                "Structure problem-solving workflows to meet the needs of service users.",
+                "Produce public relations materials to communicate ministry announcements."
+            ]
+        },
+        {
+            "role": "Co-Producer (Intern)",
+            "organisation": "Voice TV Co., Ltd.",
+            "period": "Nov 2023 – Feb 2024",
+            "points": [
+                "Co-produced for the Playlist programme team, supporting three live television programmes: Wake Up Thailand, Talking Thailand and News Headline Banter (เล่นหัวข่าว)."
+            ]
+        },
+        {
+            "role": "Graphic Designer",
+            "organisation": "Freelance",
+            "period": "",
+            "points": [
+                "Created graphic materials and PowerPoint presentations for Siamese Asset Public Company Limited.",
+                "Created social media content."
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "name": "TikTok channel @bokbakjengg",
+            "description": "Developed content and edited video clips for a channel with 3,400 followers and 505K likes."
+        },
+        {
+            "name": "KEPAT MILESTONE, KEPAT PH OFFICIAL",
+            "description": "Edited a first-anniversary video shown as an LED advertisement at NCCC Victoria Plaza Mall, Davao City, Philippines."
+        },
+        {
+            "name": "Happy Birthday Patrick, House for Patrick",
+            "description": "Edited video clips for Instagram and TikTok."
+        },
+        {
+            "name": "BeYourSideKepat",
+            "description": "Edited a video clip for the project at Union Co-Event Space."
+        }
+    ],
+    "education": [
+        {
+            "degree": "Bachelor of Communication Arts (Public Relations)",
+            "institution": "Faculty of Management Science, Phranakhon Rajabhat University",
+            "period": "Graduated 2024",
+            "result": "Second Class Honours, GPA 3.55"
+        }
+    ],
+    "skills": [
+        { "label": "Video editing", "value": "CapCut" },
+        { "label": "Microsoft Office", "value": "Word, Excel, PowerPoint" },
+        { "label": "Languages", "value": "Thai (native), English (basic)" },
+        { "label": "Strengths", "value": "Problem-solving, teamwork, time management, adaptability" }
+    ]
+}

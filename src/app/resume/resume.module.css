@@ -1,0 +1,152 @@
+/* Traditional single-column academic CV on an A4 sheet. */
+
+.page {
+    flex: 1;
+    padding: 2.5rem 1rem;
+    background: #eceeed;
+    color: #1a1a1a;
+    font-size: 10.5pt;
+    line-height: 1.45;
+}
+
+.sheet {
+    width: 100%;
+    max-width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    padding: 16mm 18mm;
+    background: #fff;
+    box-shadow: 0 1px 6px rgb(0 0 0 / 0.15);
+}
+
+.header {
+    text-align: center;
+}
+
+.name {
+    font-size: 23pt;
+    font-weight: 600;
+    line-height: 1.15;
+}
+
+.jobTitle {
+    margin-top: 0.2rem;
+    font-size: 12pt;
+}
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.1rem 1.5rem;
+    margin-top: 0.4rem;
+    font-style: normal;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+.section {
+    margin-top: 1.1rem;
+}
+
+.sectionTitle {
+    margin-bottom: 0.45rem;
+    padding-bottom: 0.1rem;
+    border-bottom: 1px solid #1a1a1a;
+    font-size: 12.5pt;
+    font-weight: 600;
+    break-after: avoid;
+}
+
+.entry {
+    break-inside: avoid;
+}
+
+.entry + .entry {
+    margin-top: 0.7rem;
+}
+
+.entryHeader {
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.entryTitle {
+    font-weight: 600;
+}
+
+.entrySubtitle {
+    font-style: italic;
+}
+
+.period {
+    flex-shrink: 0;
+}
+
+.list {
+    margin-top: 0.15rem;
+    padding-left: 1.15rem;
+    list-style: disc;
+}
+
+.list li + li {
+    margin-top: 0.1rem;
+}
+
+.list strong {
+    font-weight: 600;
+}
+
+.skill {
+    display: grid;
+    grid-template-columns: 9.5rem 1fr;
+    gap: 1rem;
+}
+
+.skill dt {
+    font-weight: 600;
+}
+
+@media (max-width: 640px) {
+    .page {
+        padding: 0;
+        background: #fff;
+    }
+
+    .sheet {
+        min-height: 0;
+        padding: 2rem 1.25rem;
+        box-shadow: none;
+    }
+
+    .entryHeader,
+    .skill {
+        display: block;
+    }
+
+    .skill + .skill {
+        margin-top: 0.4rem;
+    }
+}
+
+@page {
+    size: A4;
+    margin: 14mm 18mm;
+}
+
+@media print {
+    .page {
+        padding: 0;
+        background: #fff;
+    }
+
+    .sheet {
+        max-width: none;
+        min-height: 0;
+        padding: 0;
+        box-shadow: none;
+    }
+}
