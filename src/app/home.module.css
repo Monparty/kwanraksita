@@ -9,6 +9,9 @@
   font-size: 1.0625rem;
   font-weight: 500;
   line-height: 1.65;
+
+  /* Mouse for the cat to chase (Fluent Emoji, MIT). "3 19" is the nose, where clicks land. */
+  cursor: url("/cursor/mouse.svg") 3 19, auto;
 }
 
 .page a:focus-visible {
